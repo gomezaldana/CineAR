@@ -1,0 +1,20 @@
+.tabla-precios {
+    overflow-x: auto;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #fcf4f4;
+}
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+}
+
+table,
+th,
+td {
+    border-bottom: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
